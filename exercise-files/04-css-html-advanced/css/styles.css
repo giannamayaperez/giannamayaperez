@@ -1,3 +1,4 @@
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -34,18 +35,15 @@ p {
   margin-bottom: 24px;
 }
 
-.source {
-  font-size: 0.8rem;
+/* Source paragraph styling */
+p.source {
+  font-size: 12px;
   color: #888888;
   text-align: center;
+  margin-top: 15px;
+  margin-bottom: 16px;
 }
 
 iframe {
   margin: 20px 0;
-}
-p.source {
-  font-size: 12px !important;
-  color: #888888 !important;
-  text-align: center !important;
-  margin-top: 15px;
 }
