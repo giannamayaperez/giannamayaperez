@@ -1,91 +1,77 @@
-/* 
- * styles.css
- *
- * @author: Chopping Block (choppinblock.com)
- *
- */
-/* http://meyerweb.com/eric/tools/css/reset/ 
-   v2.0 | 20110126
-   License: none (public domain)
-*/
+* {
+    box-sizing: border-box;
+}
 
-html, body, div, span, applet, object, iframe,
-h1, h2, h3, h4, h5, h6, p, blockquote, pre,
-a, abbr, acronym, address, big, cite, code,
-del, dfn, em, img, ins, kbd, q, s, samp,
-small, strike, strong, sub, sup, tt, var,
-b, u, i, center,
-dl, dt, dd, 
-fieldset, form, label, legend,
-table, caption, tbody, tfoot, thead, tr, th, td,
-article, aside, canvas, details, embed, 
-figure, figcaption, footer, header, hgroup, 
-menu, nav, output, ruby, section, summary,
-time, mark, audio, video {
-	margin: 0;
-	padding: 0;
-	border: 0;
-	font-size: 100%;
-	font: inherit;
-	vertical-align: baseline;
-}
-/* HTML5 display-role reset for older browsers */
-article, aside, details, figcaption, figure, 
-footer, header, hgroup, menu, nav, section {
-	display: block;
-}
 body {
-	line-height: 1;
-}
-blockquote, q {
-	quotes: none;
-}
-blockquote:before, blockquote:after,
-q:before, q:after {
-	content: '';
-	content: none;
-}
-table {
-	border-collapse: collapse;
-	border-spacing: 0;
+    font-family: Georgia, serif;
+    color: #333;
+    background: white;
+    margin: 0;
+    padding: 20px;
 }
 
-/* Your styles go here */
-
-
-/* CSS, which stands for cascading style sheets, are styles you set for your HTML components */
-/* Everything has a default style  (think ugly) and here is how you can modify your style*/
-
-/* class selection*/
-.wrap{
-	width:100%;
-}
-.container{
-	width: 700px;
-	position: relative;
-	margin: 20px auto;
+.wrap {
+    max-width: 750px;
+    margin: auto;
 }
 
-/* Id selection */
-#content-content{
+.item {
+    margin-bottom: 40px;
 }
 
-/* Tag selection */
-div{
+.content {
+    width: 100%;
 }
 
-div.wrap{
+h1 {
+    font-size: 30px;
+    line-height: 1.3;
+    margin-bottom: 15px;
 }
 
-.wrap p{
-	font-family: Arial, sans-serif;
-	color: #000000;
-	font-size: 14px;
-	line-height: 1.2em;
+.first-graph {
+    font-size: 14px;
+    margin-bottom: 20px;
 }
 
-h1{
-	font-family: Arial, sans-serif;
-	color: #363636;
-	font-size: 20px;
+.source {
+    font-size: 12px;
+    color: #777;
+    margin-top: 10px;
+    text-align: center;
 }
+
+iframe {
+    width: 100%;
+    border: none;
+}
+
+.yellow1 { background: #fff9c4; }
+.yellow2 { background: #fff176; }
+.yellow3 { background: #ffee58; }
+.yellow4 { background: #fdd835; }
+.yellow5 { background: #f9a825; }
+
+.orange1 { background: #ffe0b2; }
+.orange2 { background: #ffcc80; }
+.orange3 { background: #ffb74d; }
+.orange4 { background: #ffa726; }
+.orange5 { background: #ef6c00; }
+
+.red1 { background: #ffcdd2; }
+.red2 { background: #ef9a9a; }
+.red3 { background: #e57373; }
+.red4 { background: #ef5350; }
+.red5 { background: #c62828; }
+
+.green1 { background: #c8e6c9; }
+.green2 { background: #a5d6a7; }
+.green3 { background: #81c784; }
+.green4 { background: #4caf50; }
+.green5 { background: #2e7d32; }
+
+.blue1 { background: #bbdefb; }
+.blue2 { background: #90caf9; }
+.blue3 { background: #64b5f6; }
+.blue4 { background: #2196f3; }
+.blue5 { background: #1565c0; }
